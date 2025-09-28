@@ -1,0 +1,76 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Business Card</title>
+
+</head>
+
+<body>
+<main>
+    <div class="business-card">
+       <img src="https://cdn.freecodecamp.org/curriculum/labs/flower.jpg" class="profile-image" alt="photo"> 
+       <p class="full-name">Flor</p>
+       <p class="designation">Terra</p>
+       <p class="company">Carol-Flor</p>
+       <hr>
+       <p>caroline.p.oliveiraa@gmail.com</p>
+       <p>(15) 98101-4211</p>
+       <a href="">Portfolio</a>
+       <hr>
+       <div class="social-media">
+        <h2>Connect with me</h2>   
+           
+
+           <a href="https://x.com/">Twitter</a>
+             <a href="https://www.linkedin.com/messaging/thread/2-ODEwMjgyMTQtNWNjNS00MDE3LTliNTUtNTIwNzlhYjQ0N2UxXzEwMA==/">LinkedIn</a>
+               <a href="https://github.com/">GitHub</a>
+       </div>
+    </div>
+</main>
+</body>
+
+</html>
+
+** end of index.html **
+
+** start of styles.css **
+
+body{
+  background:rosybrown;
+  font-family:"Arial", sans-serif;
+
+}
+
+p{
+  margin:5px;
+}
+
+a{
+  text-decoration:none;
+}
+
+.business-card{
+  padding:20px;
+  width:300px;
+  background-color:blue;
+  margin:100px auto;
+  text-align:center;
+  font-size:16px;
+}
+
+.profile-image{
+  max-width:100%;
+}
+
+.social-media, a{
+  color:black;
+}
+
+** end of styles.css **
+
